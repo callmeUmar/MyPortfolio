@@ -5,7 +5,7 @@ const project: Project = {
   name: 'CubeCode',
   blurb: 'A LeetCode-style practice site for the Rubik’s cube, where every puzzle and solution is machine-verified.',
   subtitle: 'Practice problems for the Rubik’s cube, where nothing is trusted from memory.',
-  stack: ['TypeScript', 'React', 'three.js', 'Web Workers'],
+  stack: ['TypeScript', 'React', 'three.js', 'MediaPipe', 'Web Workers'],
   links: {
     github: 'https://github.com/callmeUmar/CubicsCode',
   },
@@ -24,6 +24,12 @@ const project: Project = {
           heading: 'Six kinds of problem',
           paragraphs: [
             'Most problems are played: match a goal, solve several cubes at once, or take one cube through a chain of stages. Others are answered without turning anything: predict which picture a sequence makes, decide whether a position is reachable at all, or work out how many repeats of a sequence bring the cube back to solved.',
+          ],
+        },
+        {
+          heading: 'Hands-free play',
+          paragraphs: [
+            'You can also turn the cube with your hands in front of a webcam. Google MediaPipe tracks 21 points per hand in a browser Web Worker on the GPU, at 29.2 fps with about 27 ms of latency, and grab-and-drag gestures turn the cube’s faces.',
           ],
         },
       ],
@@ -102,6 +108,7 @@ const project: Project = {
       list: [
         '60 validated problems across six kinds and nine skill tags, from Easy to Hard.',
         'Every reference solution is machine-checked; those of 7 moves or fewer are proven optimal.',
+        'Hand gestures verified with simulated-hand tests: every layer twist of 80° or more was detected, with zero false moves over 4.7 minutes of other hand activity.',
         'Mix generates Easy and Medium puzzles with a proven minimum move count, and Hard puzzles drawn uniformly from all reachable positions.',
         'Nothing is random at runtime except Mix: every generated problem comes from a recorded seed, and tests rebuild each one from its recipe.',
         'Storage sits behind five interfaces, so swapping localStorage for a backend is a one-line change.',

@@ -144,7 +144,7 @@ export default function ProjectPage() {
     return (
       <main className="page">
         <p className="breadcrumb">
-          <Link to="/" viewTransition>Umar Turdumambetov</Link> / <span>Projects</span>
+          <Link to="/" viewTransition>Umar Dan</Link> / <span>Projects</span>
         </p>
         <h1 className="project-title">Project not found</h1>
         <p>
@@ -209,7 +209,7 @@ export default function ProjectPage() {
   return (
     <main className="page project-page">
       <p className="breadcrumb">
-        <Link to="/" viewTransition>Umar Turdumambetov</Link> / <span>Projects</span>
+        <Link to="/" viewTransition>Umar Dan</Link> / <span>Projects</span>
       </p>
 
       <h1
@@ -223,7 +223,7 @@ export default function ProjectPage() {
       <div className="project-meta">
         <div className="project-meta-row">
           <span className="project-meta-label">Author</span>
-          <span className="project-meta-value">Umar Turdumambetov</span>
+          <span className="project-meta-value">Umar Dan</span>
         </div>
         <div className="project-meta-row">
           <span className="project-meta-label">Published</span>

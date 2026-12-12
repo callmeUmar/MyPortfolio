@@ -41,7 +41,7 @@ export default function Home() {
   return (
     <main className="home">
       <div className="home-row">
-        <h1 className="home-label">Umar Turdumambetov</h1>
+        <h1 className="home-label">Umar Dan</h1>
         <p className="home-value">
           <span>Computer Science and Math, Whitman College</span>
           <span className="year">Expected 2028</span>
